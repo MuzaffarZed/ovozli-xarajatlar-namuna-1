@@ -1,0 +1,7 @@
+{
+  "name": "Mening Xarajatlarim",
+  "description": "Xarajatlarni boshqarish, offline rejim va chiroyli fon rasmlari bilan jihozlangan shaxsiy moliya yordamchisi.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
